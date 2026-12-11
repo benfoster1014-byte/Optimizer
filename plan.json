@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "name": "7-Week Optimizer · finish",
+  "updatedAt": "2026-12-11",
+  "startDate": "2026-11-02",
+  "endDate": "2026-12-27",
+  "changelog": [
+    {
+      "version": 1,
+      "date": "2026-12-11",
+      "summary": "Moved over from the 7-Week Optimizer page: weeks 6 and 7, then vacation week."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-11",
+      "summary": "Your plan now syncs from GitHub. Future changes show up here automatically."
+    }
+  ],
+  "readiness": {
+    "greenMin": 67,
+    "yellowMin": 34,
+    "notes": {
+      "lift": {
+        "green": "Train as written. Add weight where last week's sets felt easy.",
+        "yellow": "Same session, but hold last week's weights (no increases) and stop every set 2 reps short. Skip the last superset if you're dragging.",
+        "red": "Light day: 2 sets of the first 3 supersets only, about 70% of last week's weights, stop 3 reps short. Warm up 5 min first. Red days stay out of strength trends."
+      },
+      "hiit": {
+        "green": "Full circuit, 3 rounds.",
+        "yellow": "2 rounds, steady effort. Done after round 2.",
+        "red": "Swapped for easy recovery cardio."
+      },
+      "intervals": {
+        "green": "4 hard intervals as written.",
+        "yellow": "3 intervals instead of 4, and back the hard effort off a notch. Done after interval 3.",
+        "red": "Swapped for easy recovery cardio."
+      },
+      "cardio": {
+        "green": "Go as planned.",
+        "yellow": "Keep it truly easy: heart rate under 140 the whole time.",
+        "red": "Easy walk only, 20–40 min, heart rate under 130. Walking the dog counts."
+      }
+    },
+    "redLift": {
+      "maxBlocks": 3,
+      "maxSets": 2,
+      "targetPct": 0.7
+    },
+    "yellowTrim": 1,
+    "redCardio": {
+      "id": "recovery",
+      "title": "Recovery cardio (red day)",
+      "tag": "Easy cardio",
+      "kind": "cardio",
+      "rx": "20–40 min easy walk or bike instead of the hard session. Heart rate under 130."
+    }
+  },
+  "template": {
+    "mon": "lo",
+    "tue": "z2",
+    "wed": "up",
+    "thu": "iv",
+    "fri": "fb"
+  },
+  "weeks": {
+    "2026-12-07": {
+      "note": "Back midweek: Monday and Tuesday are optional F45 or rest. The three lifts run Wednesday to Friday, so let Wednesday's recovery set the weights.",
+      "days": {
+        "mon": "f45",
+        "tue": "f45",
+        "wed": "lo",
+        "thu": "up",
+        "fri": "fb"
+      },
+      "optional": [
+        "mon",
+        "tue"
+      ]
+    },
+    "2026-12-14": {
+      "note": "Last week of the block. Optional Saturday: 45–60 min easy walk or bike, heart rate under 140."
+    },
+    "2026-12-21": {
+      "note": "Vacation week. Everything is optional: walk, move, enjoy it.",
+      "days": {
+        "mon": "walk",
+        "tue": "rest",
+        "wed": "walk",
+        "thu": "rest",
+        "fri": "walk"
+      },
+      "optional": [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    }
+  },
+  "sessions": [
+    {
+      "id": "lo",
+      "title": "Lower + Push",
+      "tag": "Lower + Push",
+      "kind": "lift",
+      "durationMin": 50,
+      "blocks": [
+        {
+          "type": "Superset",
+          "rest": "2 min",
+          "exercises": [
+            {
+              "code": "A1",
+              "name": "Barbell back squat",
+              "rx": "3 × 6–8",
+              "sets": 3,
+              "track": true,
+              "key": "back-squat",
+              "note": "High bar, hands a bit wider than shoulders to go easy on the labrum. Add 5–10 lb once all 3 sets hit 8."
+            },
+            {
+              "code": "A2",
+              "name": "DB lateral raise",
+              "rx": "3 × 12–15",
+              "sets": 3,
+              "track": true,
+              "key": "lateral-raise",
+              "note": "Raise to shoulder height only, thumbs level or slightly up, slow on the way down."
+            }
+          ]
+        },
+        {
+          "type": "Superset",
+          "rest": "90 s",
+          "exercises": [
+            {
+              "code": "B1",
+              "name": "Bench press",
+              "rx": "8, 6, 4",
+              "sets": 3,
+              "track": true,
+              "key": "bench-press",
+              "note": "Add weight each set."
+            },
+            {
+              "code": "B2",
+              "name": "Bulgarian split squat",
+              "rx": "3 × 8–12 / leg",
+              "sets": 3,
+              "track": true,
+              "key": "bulgarian-split-squat",
+              "note": "Work up to 12 per leg with the dumbbells, then switch to the 25-lb handle plates (50 total)."
+            }
+          ]
+        },
+        {
+          "type": "Superset",
+          "rest": "90 s",
+          "exercises": [
+            {
+              "code": "C1",
+              "name": "Barbell RDL",
+              "rx": "3 × 8",
+              "sets": 3,
+              "track": true,
+              "key": "barbell-rdl",
+              "note": "Soft knees, bar close to your legs, hips back to a deep hamstring stretch, then stand. Moderate weight; heavy pulls stay on Friday."
+            },
+            {
+              "code": "C2",
+              "name": "Band triceps pushdown",
+              "rx": "3 × 15",
+              "sets": 3,
+              "note": "Elbows pinned to your sides, full lockout."
+            }
+          ]
+        },
+        {
+          "type": "Core superset",
+          "rest": "45 s",
+          "exercises": [
+            {
+              "code": "D1",
+              "name": "DB dead bug",
+              "rx": "3 × 8 / side",
+              "sets": 3,
+              "note": "Hold a dumbbell over your chest, low back pressed flat, slow reps."
+            },
+            {
+              "code": "D2",
+              "name": "Ab wheel rollout",
+              "rx": "2 × max",
+              "sets": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up",
+      "title": "Upper",
+      "tag": "Upper",
+      "kind": "lift",
+      "durationMin": 50,
+      "blocks": [
+        {
+          "type": "Superset",
+          "rest": "90 s",
+          "exercises": [
+            {
+              "code": "A1",
+              "name": "Pull-ups",
+              "rx": "3 × max",
+              "sets": 3,
+              "track": true,
+              "unit": "reps",
+              "key": "pull-ups",
+              "note": "Clean reps to failure. Log your reps."
+            },
+            {
+              "code": "A2",
+              "name": "Incline DB bench press",
+              "rx": "3 × 10–15",
+              "sets": 3,
+              "track": true,
+              "key": "incline-db-bench",
+              "note": "Build to 15 reps a set. Your dumbbells top out at 20 each, so once you own the reps, slow the lowering to 3 s."
+            }
+          ]
+        },
+        {
+          "type": "Superset",
+          "rest": "75 s",
+          "exercises": [
+            {
+              "code": "B1",
+              "name": "Landmine handle row",
+              "rx": "8, 6, 4",
+              "sets": 3,
+              "track": true,
+              "key": "landmine-row",
+              "note": "Add weight each set."
+            },
+            {
+              "code": "B2",
+              "name": "DB chest fly",
+              "rx": "3 × 12–15",
+              "sets": 3,
+              "track": true,
+              "key": "db-chest-fly",
+              "note": "Slow on the way down, stretch at the bottom."
+            }
+          ]
+        },
+        {
+          "type": "Superset",
+          "rest": "45 s",
+          "exercises": [
+            {
+              "code": "C1",
+              "name": "3-way raise",
+              "rx": "3 × 8 each",
+              "sets": 3,
+              "note": "Front, lateral, rear delt. Light weight."
+            },
+            {
+              "code": "C2",
+              "name": "Band face pull",
+              "rx": "3 × 15",
+              "sets": 3,
+              "note": "Pull to your forehead, elbows high, squeeze the rear delts."
+            }
+          ]
+        },
+        {
+          "type": "Superset",
+          "rest": "45 s",
+          "exercises": [
+            {
+              "code": "D1",
+              "name": "EZ bar curl 21s",
+              "rx": "3 × 21",
+              "sets": 3,
+              "track": true,
+              "key": "ez-curl-21s",
+              "note": "7 bottom-half reps, 7 top-half reps, 7 full reps, no rest between. Elbows pinned, no swinging."
+            },
+            {
+              "code": "D2",
+              "name": "Band triceps pushdown",
+              "rx": "3 × 15",
+              "sets": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb",
+      "title": "Hinge + Full",
+      "tag": "Hinge + Full",
+      "kind": "lift",
+      "durationMin": 55,
+      "blocks": [
+        {
+          "type": "Straight",
+          "rest": "2–3 min",
+          "exercises": [
+            {
+              "code": "A",
+              "name": "Trap bar deadlift",
+              "rx": "8, 6, 6",
+              "sets": 3,
+              "track": true,
+              "key": "trap-bar-deadlift",
+              "note": "Add weight on set 2."
+            }
+          ]
+        },
+        {
+          "type": "Superset",
+          "rest": "75 s",
+          "exercises": [
+            {
+              "code": "B1",
+              "name": "Close-grip bench press",
+              "rx": "3 × 8",
+              "sets": 3,
+              "track": true,
+              "key": "close-grip-bench"
+            },
+            {
+              "code": "B2",
+              "name": "DB row, both arms",
+              "rx": "3 × 10–12",
+              "sets": 3,
+              "track": true,
+              "key": "db-row",
+              "note": "Bent over, row both together. Use the 25-lb handle plates (50 total) once 12 reps with the dumbbells is easy."
+            }
+          ]
+        },
+        {
+          "type": "Superset",
+          "rest": "75 s",
+          "exercises": [
+            {
+              "code": "C1",
+              "name": "Heel-elevated goblet squat",
+              "rx": "3 × 12–15",
+              "sets": 3,
+              "track": true,
+              "key": "goblet-squat",
+              "note": "Heels on a plate, upright torso, 3 s down with a 1 s pause at the bottom."
+            },
+            {
+              "code": "C2",
+              "name": "Chin-ups",
+              "rx": "2 × max",
+              "sets": 2,
+              "track": true,
+              "unit": "reps",
+              "key": "chin-ups",
+              "note": "Palms facing you. Log your reps."
+            }
+          ]
+        },
+        {
+          "type": "Superset",
+          "rest": "45 s",
+          "exercises": [
+            {
+              "code": "D1",
+              "name": "Hammer curl",
+              "rx": "3 × 10–15",
+              "sets": 3,
+              "track": true,
+              "key": "hammer-curl",
+              "note": "Build to 15 reps, then slow the lowering to 3 s."
+            },
+            {
+              "code": "D2",
+              "name": "Band Pallof press",
+              "rx": "3 × 10 / side",
+              "sets": 3,
+              "note": "Press out, hold 2 s, don't let the band turn you."
+            }
+          ]
+        },
+        {
+          "type": "Finisher",
+          "rest": "60–90 s",
+          "exercises": [
+            {
+              "code": "E",
+              "name": "Plate farmer's carry",
+              "rx": "3 × 40 yd",
+              "sets": 3,
+              "track": true,
+              "key": "farmers-carry",
+              "note": "A plate in each hand, walk tall with short, quick steps. Log the combined weight. Once all 3 trips feel solid, go 50 yd, then 60."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "title": "Zone 2 cardio",
+      "tag": "Zone 2",
+      "kind": "cardio",
+      "durationMin": 40,
+      "rx": "35–45 min, heart rate under ~140 the whole time. Bike or incline walk is best; a slow run is fine. You should be able to talk in full sentences."
+    },
+    {
+      "id": "iv",
+      "title": "Bike intervals · 4 × 4",
+      "tag": "Intervals",
+      "kind": "intervals",
+      "durationMin": 35,
+      "rx": "5 min easy warm-up · 4 × 4 min hard with 3 min easy spin between · 5 min cool-down.",
+      "timer": {
+        "prep": 10,
+        "warmup": 300,
+        "work": 240,
+        "rest": 180,
+        "reps": 4,
+        "cooldown": 300
+      }
+    },
+    {
+      "id": "hiit",
+      "title": "Dumbbell HIIT",
+      "tag": "HIIT",
+      "kind": "hiit",
+      "durationMin": 31,
+      "rx": "2 × 20 lb dumbbells · 40 s on / 20 s off · 1 min between rounds.",
+      "timer": {
+        "prep": 10,
+        "work": 40,
+        "rest": 20,
+        "rounds": 3,
+        "roundRest": 60,
+        "exercises": [
+          "Goblet squat",
+          "Single-arm row",
+          "DB hops",
+          "DB curls",
+          "Reverse lunge",
+          "Floor press",
+          "DB swings",
+          "Farmer's march",
+          "Plank drags",
+          "Squat to press"
+        ]
+      }
+    },
+    {
+      "id": "f45",
+      "title": "F45 class (optional)",
+      "tag": "F45 · optional",
+      "kind": "class",
+      "durationMin": 45,
+      "optional": true,
+      "rx": "If you make a class, go hard: it's your hard cardio for the week. If not, rest or walk. Either way this day never counts as missed."
+    },
+    {
+      "id": "walk",
+      "title": "Easy walk",
+      "tag": "Walk",
+      "kind": "cardio",
+      "durationMin": 45,
+      "optional": true,
+      "rx": "30–60 min easy walk, anywhere. Optional."
+    }
+  ],
+  "targets": {
+    "2026-12-07": {
+      "back-squat": [
+        215,
+        255,
+        255
+      ],
+      "lateral-raise": [
+        40,
+        40,
+        40
+      ],
+      "db-chest-fly": [
+        40,
+        40,
+        40
+      ],
+      "bench-press": [
+        115,
+        135,
+        155
+      ],
+      "bulgarian-split-squat": [
+        50,
+        50,
+        50
+      ],
+      "barbell-rdl": [
+        165,
+        165,
+        165
+      ],
+      "pull-ups": [
+        7,
+        6,
+        6
+      ],
+      "incline-db-bench": [
+        40,
+        40,
+        40
+      ],
+      "landmine-row": [
+        110,
+        130,
+        140
+      ],
+      "ez-curl-21s": [
+        40,
+        40,
+        40
+      ],
+      "trap-bar-deadlift": [
+        245,
+        305,
+        335
+      ],
+      "close-grip-bench": [
+        110,
+        120,
+        120
+      ],
+      "db-row": [
+        50,
+        50,
+        50
+      ],
+      "goblet-squat": [
+        25,
+        25,
+        25
+      ],
+      "chin-ups": [
+        5,
+        5
+      ],
+      "hammer-curl": [
+        40,
+        40,
+        40
+      ],
+      "farmers-carry": [
+        90,
+        90,
+        90
+      ]
+    },
+    "2026-12-14": {
+      "back-squat": [
+        225,
+        265,
+        265
+      ],
+      "lateral-raise": [
+        40,
+        40,
+        40
+      ],
+      "db-chest-fly": [
+        40,
+        40,
+        40
+      ],
+      "bench-press": [
+        120,
+        140,
+        160
+      ],
+      "bulgarian-split-squat": [
+        50,
+        50,
+        50
+      ],
+      "barbell-rdl": [
+        175,
+        175,
+        175
+      ],
+      "pull-ups": [
+        8,
+        6,
+        6
+      ],
+      "incline-db-bench": [
+        40,
+        40,
+        40
+      ],
+      "landmine-row": [
+        115,
+        135,
+        145
+      ],
+      "ez-curl-21s": [
+        45,
+        45,
+        45
+      ],
+      "trap-bar-deadlift": [
+        255,
+        315,
+        345
+      ],
+      "close-grip-bench": [
+        115,
+        125,
+        125
+      ],
+      "db-row": [
+        50,
+        50,
+        50
+      ],
+      "goblet-squat": [
+        25,
+        25,
+        25
+      ],
+      "chin-ups": [
+        6,
+        5
+      ],
+      "hammer-curl": [
+        40,
+        40,
+        40
+      ],
+      "farmers-carry": [
+        90,
+        90,
+        90
+      ]
+    }
+  },
+  "targetNotes": {
+    "2026-12-07": "Dumbbell weights are both hands combined. Targets assume a green morning; the recovery switch adjusts them.",
+    "2026-12-14": "Draft targets, finalized after week 6 is logged. Dumbbell weights are both hands combined."
+  }
+}
